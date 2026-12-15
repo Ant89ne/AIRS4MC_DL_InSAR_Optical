@@ -1,0 +1,13 @@
+# Install: pip install -r requirements.txt
+# Tested with Python 3.14, torch 2.15, numpy 2.5, pandas 3.1, matplotlib 3.11.
+# For a GPU, install torch first following https://pytorch.org/get-started/locally/
+torch>=2.0
+numpy>=1.24
+pandas>=2.0
+tifffile>=2023.1
+matplotlib>=3.7
+tqdm>=4.60
+jupyterlab>=4.0            # or any Jupyter front end (VS Code: ipykernel is enough)
+ipykernel>=6.0
+ipywidgets>=8.0            # progress bars of tqdm in the notebooks
+wandb>=0.19              # optional: experiment tracking, used only if verboseWandb = True
